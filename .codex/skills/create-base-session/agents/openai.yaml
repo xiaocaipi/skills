@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Base Session"
+  short_description: "生成简洁 CLAUDE.md 和 AGENTS.md"
+  default_prompt: "Use $create-base-session to generate brief CLAUDE.md and AGENTS.md files for a service project."
